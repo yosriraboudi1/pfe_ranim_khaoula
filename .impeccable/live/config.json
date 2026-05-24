@@ -1,0 +1,6 @@
+{
+  "files": ["APUS-ERP-Front/src/index.html"],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}

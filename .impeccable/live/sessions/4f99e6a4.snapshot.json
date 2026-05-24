@@ -1,0 +1,20 @@
+{
+  "id": "4f99e6a4",
+  "phase": "completed",
+  "pageUrl": "/auth/login",
+  "sourceFile": null,
+  "expectedVariants": 4,
+  "arrivedVariants": 4,
+  "visibleVariant": 1,
+  "paramValues": {},
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 9,
+  "activeOwner": "ca844484",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [],
+  "updatedAt": "2026-05-18T13:18:43.622Z"
+}

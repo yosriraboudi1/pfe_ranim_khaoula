@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-18T00:00:00Z",
+  "title": "Design System: APUS ERP",
+  "extensions": {
+    "colorMeta": {
+      "blueprint-blue": {
+        "role": "primary",
+        "displayName": "Blueprint Blue",
+        "canonical": "#2563eb",
+        "tonalRamp": ["#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#bfdbfe"]
+      },
+      "blueprint-blue-dark": {
+        "role": "primary",
+        "displayName": "Blueprint Blue Dark",
+        "canonical": "#1d4ed8",
+        "tonalRamp": ["#1e3a8a", "#1e40af", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#bfdbfe"]
+      },
+      "blueprint-blue-pale": {
+        "role": "primary",
+        "displayName": "Blueprint Blue Pale",
+        "canonical": "#eff6ff",
+        "tonalRamp": ["#1e40af", "#2563eb", "#3b82f6", "#93c5fd", "#bfdbfe", "#dbeafe", "#eff6ff", "#f8fbff"]
+      },
+      "drafting-navy": {
+        "role": "neutral",
+        "displayName": "Drafting Navy",
+        "canonical": "#0d1b2a",
+        "tonalRamp": ["#060c13", "#0d1b2a", "#1a2d42", "#263d58", "#334d68", "#516880", "#8a9faf", "#c2d0db"]
+      },
+      "deep-surface": {
+        "role": "neutral",
+        "displayName": "Deep Surface",
+        "canonical": "#1a1a1a",
+        "tonalRamp": ["#0a0a0a", "#111111", "#1a1a1a", "#242424", "#2e2e2e", "#3a3a3a", "#525252", "#737373"]
+      },
+      "ledger-background": {
+        "role": "neutral",
+        "displayName": "Ledger Background",
+        "canonical": "#eef2ff",
+        "tonalRamp": ["#3730a3", "#4338ca", "#818cf8", "#a5b4fc", "#c7d2fe", "#e0e7ff", "#eef2ff", "#f8f9ff"]
+      },
+      "semantic-violet": {
+        "role": "secondary",
+        "displayName": "Violet Domain (Entités)",
+        "canonical": "#7c3aed",
+        "tonalRamp": ["#3b0764", "#4c1d95", "#6d28d9", "#7c3aed", "#8b5cf6", "#a78bfa", "#c4b5fd", "#ede9fe"]
+      },
+      "semantic-cyan": {
+        "role": "tertiary",
+        "displayName": "Cyan Domain (Tiers)",
+        "canonical": "#0891b2",
+        "tonalRamp": ["#083344", "#0c4a6e", "#0369a1", "#0891b2", "#06b6d4", "#22d3ee", "#67e8f9", "#cffafe"]
+      },
+      "semantic-green": {
+        "role": "tertiary",
+        "displayName": "Green Domain (Articles/Actif)",
+        "canonical": "#059669",
+        "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#059669", "#10b981", "#34d399", "#6ee7b7", "#d1fae5"]
+      },
+      "semantic-amber": {
+        "role": "tertiary",
+        "displayName": "Amber Domain (Documents)",
+        "canonical": "#d97706",
+        "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#d97706", "#f59e0b", "#fbbf24", "#fef3c7"]
+      },
+      "error-red": {
+        "role": "neutral",
+        "displayName": "Error Red",
+        "canonical": "#ef4444",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#ef4444", "#f87171", "#fca5a5", "#fee2e2"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Wordmarks, login title, welcome hero. Syne 800 only. Never in operational modules." },
+      "headline": { "displayName": "Headline", "purpose": "Toolbar page title. One per screen." },
+      "title": { "displayName": "Title", "purpose": "Card headers, section titles, table column headers." },
+      "body": { "displayName": "Body", "purpose": "Form content, table cells, descriptions. Max 65ch in reading zones." },
+      "label": { "displayName": "Label", "purpose": "Section headers (sidebar), session chips, meta-data. Always uppercase with letter-spacing." }
+    },
+    "shadows": [
+      { "name": "micro-ambient", "value": "0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.04)", "purpose": "Cards and stat-cards at rest. Almost invisible; separates from background." },
+      { "name": "contextual", "value": "0 8px 30px rgba(0,0,0,0.12)", "purpose": "Dialogs, profile dropdown, notification panel. Affirmed floating presence." },
+      { "name": "action-blue", "value": "0 4px 16px rgba(37,99,235,0.3)", "purpose": "Primary button at rest. Signals clickability." },
+      { "name": "action-blue-hover", "value": "0 6px 24px rgba(37,99,235,0.45)", "purpose": "Primary button on hover. Intensified lift." },
+      { "name": "semantic-hover-blue", "value": "0 20px 44px rgba(37,99,235,0.18), 0 6px 16px rgba(0,0,0,0.06)", "purpose": "Sociétés stat-card hover." },
+      { "name": "semantic-hover-violet", "value": "0 20px 44px rgba(124,58,237,0.18), 0 6px 16px rgba(0,0,0,0.06)", "purpose": "Entités stat-card hover." },
+      { "name": "semantic-hover-cyan", "value": "0 20px 44px rgba(8,145,178,0.18), 0 6px 16px rgba(0,0,0,0.06)", "purpose": "Tiers stat-card hover." },
+      { "name": "semantic-hover-green", "value": "0 20px 44px rgba(5,150,105,0.18), 0 6px 16px rgba(0,0,0,0.06)", "purpose": "Articles stat-card hover." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Sidebar collapse, submenu expand, nav transitions." },
+      { "name": "ease-lift", "value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "purpose": "Stat-card hover lift. Slight overshoot for physical feel." },
+      { "name": "ease-subtle", "value": "ease", "purpose": "Micro-interactions: color changes, opacity fades, border transitions." },
+      { "name": "duration-fast", "value": "150ms", "purpose": "Hover color and border changes." },
+      { "name": "duration-base", "value": "200ms", "purpose": "Button transitions, focus rings, input borders." },
+      { "name": "duration-expand", "value": "280ms", "purpose": "Sidebar width collapse/expand." },
+      { "name": "duration-card-hover", "value": "380ms", "purpose": "Stat-card perspective lift + shadow." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "768px", "purpose": "Sidebar becomes fixed overlay; content reflows to single column." },
+      { "name": "tablet", "value": "1024px", "purpose": "Stats grid reduces to 2 columns; profile card spans full width." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call-to-action. Used for form submit, create actions, primary confirmations.",
+      "html": "<button class=\"ds-btn-primary\"><span>Créer</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; background: #2563eb; color: #ffffff; border: none; border-radius: 12px; font-size: 0.9rem; font-weight: 700; font-family: Inter, 'DM Sans', sans-serif; letter-spacing: 0.02em; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease; } .ds-btn-primary:hover { background: #1d4ed8; box-shadow: 0 6px 24px rgba(37,99,235,0.45); transform: translateY(-1px); } .ds-btn-primary:active { transform: scale(0.99) translateY(0); } .ds-btn-primary:disabled { opacity: 0.6; cursor: not-allowed; box-shadow: none; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action button. Used for cancel, filter actions, quick-action tiles.",
+      "html": "<button class=\"ds-btn-ghost\"><span>Annuler</span></button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; background: #f8fafc; color: #475569; border: 1.5px solid #e8eef6; border-radius: 12px; font-size: 0.875rem; font-weight: 600; font-family: Inter, sans-serif; cursor: pointer; transition: all 0.2s ease; } .ds-btn-ghost:hover { border-color: #2563eb; background: #eff6ff; color: #2563eb; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(37,99,235,0.12); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Standard form field. Used in all forms, filters, search bars.",
+      "html": "<div class=\"ds-input-wrap\"><svg class=\"ds-input-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/></svg><input class=\"ds-input\" type=\"text\" placeholder=\"Nom complet\" /></div>",
+      "css": ".ds-input-wrap { display: flex; align-items: center; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 0 16px; background: #ffffff; transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-input-wrap:focus-within { border-color: #2563eb; box-shadow: 0 0 0 3.5px rgba(37,99,235,0.1); } .ds-input-icon { flex-shrink: 0; margin-right: 12px; } .ds-input { flex: 1; border: none; outline: none; font-size: 0.9rem; font-family: Inter, 'DM Sans', sans-serif; color: #0f172a; padding: 14px 0; background: transparent; } .ds-input::placeholder { color: #c4cad8; font-size: 0.875rem; }"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "chip-status",
+      "description": "Semantic status indicator. Color encodes domain or state.",
+      "html": "<div style=\"display:flex;gap:8px\"><span class=\"ds-chip ds-chip--active\">Actif</span><span class=\"ds-chip ds-chip--neutral\">Inactif</span><span class=\"ds-chip ds-chip--error\">Erreur</span></div>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; font-family: Inter, sans-serif; } .ds-chip--active { background: rgba(5,150,105,0.1); color: #059669; } .ds-chip--neutral { background: rgba(148,163,184,0.15); color: #94a3b8; } .ds-chip--error { background: rgba(239,68,68,0.15); color: #ef4444; } .ds-chip--blue { background: rgba(37,99,235,0.1); color: #2563eb; } .ds-chip--violet { background: rgba(124,58,237,0.1); color: #7c3aed; } .ds-chip--cyan { background: rgba(8,145,178,0.1); color: #0891b2; }"
+    },
+    {
+      "name": "Stat Card",
+      "kind": "card",
+      "refersTo": "stat-card",
+      "description": "KPI metric card on dashboard. Each has a semantic accent color matching its domain.",
+      "html": "<div class=\"ds-stat-card ds-stat-blue\"><div class=\"ds-stat-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><polyline points=\"9 22 9 12 15 12 15 22\"/></svg></div><div class=\"ds-stat-details\"><div class=\"ds-stat-value\">14</div><div class=\"ds-stat-label\">Sociétés</div><div class=\"ds-stat-sub\">actives ce trimestre</div></div></div>",
+      "css": ".ds-stat-card { display: flex; align-items: center; gap: 18px; padding: 22px 20px 22px 24px; border-radius: 14px; border: 1.5px solid #e8eef6; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); position: relative; overflow: hidden; transition: transform 0.38s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.38s ease, border-color 0.25s ease; cursor: pointer; } .ds-stat-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; border-radius: 0; } .ds-stat-blue::before { background: linear-gradient(to bottom, #2563eb, #3b82f6); } .ds-stat-blue:hover { transform: perspective(900px) rotateX(4deg) translateY(-7px); box-shadow: 0 20px 44px rgba(37,99,235,0.18), 0 6px 16px rgba(0,0,0,0.06); border-color: rgba(37,99,235,0.3); } .ds-stat-icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; background: rgba(37,99,235,0.09); color: #2563eb; } .ds-stat-details { flex: 1; min-width: 0; } .ds-stat-value { font-size: 2.4rem; font-weight: 800; line-height: 1; margin-bottom: 4px; letter-spacing: -0.03em; color: #2563eb; font-family: Inter, sans-serif; } .ds-stat-label { font-size: 0.82rem; font-weight: 700; color: #334155; margin-bottom: 2px; font-family: Inter, sans-serif; } .ds-stat-sub { font-size: 0.72rem; color: #94a3b8; font-family: Inter, sans-serif; }"
+    },
+    {
+      "name": "Nav Item",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Sidebar navigation item. Dark background context; active state fills with Blueprint Blue.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item ds-nav-active\" href=\"#\"><span class=\"ds-nav-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/></svg></span><span class=\"ds-nav-label\">Tableau de bord</span></a><a class=\"ds-nav-item\" href=\"#\"><span class=\"ds-nav-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M23 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/></svg></span><span class=\"ds-nav-label\">Utilisateurs</span></a></nav>",
+      "css": ".ds-nav { background: #0d1b2a; padding: 4px 10px; border-radius: 12px; display: flex; flex-direction: column; gap: 2px; } .ds-nav-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; color: #94a3b8; font-size: 0.92rem; font-weight: 500; text-decoration: none; font-family: Inter, sans-serif; transition: background 0.18s ease, color 0.18s ease; } .ds-nav-item:hover { background: rgba(255,255,255,0.07); color: #e2e8f0; } .ds-nav-active { background: #2563eb; color: #ffffff; } .ds-nav-icon { display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; } .ds-nav-label { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }"
+    },
+    {
+      "name": "Content Card",
+      "kind": "card",
+      "refersTo": "content-card",
+      "description": "General content container for dashboard sections, data panels, form groups.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-header\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg><span class=\"ds-card-title\">Activité récente</span></div><div class=\"ds-card-body\"><p class=\"ds-card-text\">Aucune activité récente à afficher.</p></div></div>",
+      "css": ".ds-card { border-radius: 14px; border: 1px solid #e8eef6; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.04); overflow: hidden; } .ds-card-header { display: flex; align-items: center; gap: 10px; padding: 20px 20px 0; font-family: Inter, sans-serif; } .ds-card-title { font-size: 1rem; font-weight: 700; color: #0f172a; letter-spacing: -0.01em; } .ds-card-body { padding: 20px; } .ds-card-text { font-size: 0.875rem; color: #64748b; font-family: Inter, sans-serif; margin: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La Salle des Plans",
+    "overview": "APUS ERP se présente comme une salle des plans d'architecte: un espace de travail précis où chaque module occupe sa place déterminée, chaque donnée est tracée avec intention. L'interface emprunte le vocabulaire visuel du dessin technique: grilles blueprint en fond, navy profond comme encre de tirage, bleu cobalt pour les lignes de construction actives.\n\nLa dualité lumière/obscurité est résolue par la scène d'usage: travail en plein jour sur thème clair (fond #eef2ff, papier millimétré bleuté), clôtures nocturnes sur thème sombre (near-black #111111, atelier fermé, concentré).\n\nLe système refuse tout ce qui appartient aux SaaS de croissance: pas de dégradés violets, pas de glassmorphism décoratif, pas de metrics héroïques avec gradients d'accentuation.",
+    "keyCharacteristics": [
+      "Palette architecture navale: navy profound + cobalt technique + fond papier millimétré",
+      "Accents sémantiques par type d'entité: couleur = information métier",
+      "Typographie bicéphale: Syne pour les identifiants de marque, Inter pour la densité opérationnelle",
+      "Élévation physique au survol, plat au repos",
+      "Mode sombre natif: noir d'encre #111111, surfaces ardoise #1a1a1a"
+    ],
+    "rules": [
+      { "name": "La Règle du Code Couleur", "body": "Chaque domaine métier possède sa couleur sémantique. Cette couleur apparaît dans l'icône de la stat-card, la valeur numérique, l'ombre de survol, le badge de statut associé. Mélanger les couleurs entre domaines est interdit.", "section": "colors" },
+      { "name": "La Règle du Bleu Unique", "body": "Blueprint Blue est le seul bleu d'action. Les accents sémantiques (indigo, violet) ne sont jamais utilisés sur des boutons ou liens interactifs génériques.", "section": "colors" },
+      { "name": "La Règle Syne/Inter", "body": "Syne n'apparaît que dans le wordmark et les grandes titres d'entrée. Dans l'application opérationnelle, Inter règne seul.", "section": "typography" },
+      { "name": "La Règle Plat-par-Défaut", "body": "Toute surface est plate au repos. L'ombre apparaît uniquement en réponse à un état (hover, focus, flottant).", "section": "elevation" }
+    ],
+    "dos": [
+      "Do utiliser Blueprint Blue (#2563eb) pour tout élément d'action primaire",
+      "Do respecter le code couleur sémantique: vert pour Articles/actif, violet pour Entités/exercice, cyan pour Tiers, ambre pour Documents, indigo pour Utilisateurs",
+      "Do maintenir l'élévation flat au repos",
+      "Do utiliser le radius 12px comme unité standard, 14px pour les cartes, 999px pour les chips",
+      "Do utiliser Syne uniquement pour les wordmarks et titres d'entrée"
+    ],
+    "donts": [
+      "Don't utiliser des dégradés de texte (background-clip: text)",
+      "Don't glassmorphism décoratif sur les cartes de contenu",
+      "Don't utiliser des side-stripes >1px comme seul indicateur de statut",
+      "Don't introduire de nouvelles couleurs d'accentuation hors des 5 couleurs sémantiques existantes",
+      "Don't animer des propriétés de layout (width, height, top, left)",
+      "Don't utiliser Syne dans les modules internes de l'application",
+      "Don't modal en premier réflexe pour les formulaires légers"
+    ]
+  }
+}
